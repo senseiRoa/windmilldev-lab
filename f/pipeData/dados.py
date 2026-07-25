@@ -54,7 +54,7 @@ def ronda(jugador: str, case: int, ronda_num: int) -> dict:
 
 
 def main(
-    players: list = ["Jugador 1", "Jugador 2"],
+    players: list = ["Jugador andres", "Jugadora yuri", "Jugador carlos", "Jugadora laura"],
     initial_money: int = 300,
     case: int = 100,
     seed: int = 0,
