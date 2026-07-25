@@ -12,7 +12,30 @@ auto_invite:
 color: '#237baf'
 error_handler: null
 git_sync:
-  repositories: []
+  repositories:
+    - exclude_types_override: []
+      git_repo_resource_path: $res:u/andres308g/instructive_git_repository
+      group_by_folder: false
+      settings:
+        exclude_path: []
+        extra_include_path: []
+        include_path:
+          - f/**
+        include_type:
+          - script
+          - flow
+          - app
+          - folder
+          - workspacedependencies
+          - resourcetype
+          - variable
+          - schedule
+          - group
+          - settings
+          - resource
+          - user
+          - trigger
+      use_individual_branch: false
 operator_settings:
   assets: true
   audit_logs: true
