@@ -6,6 +6,29 @@ auto_invite:
   mode: invite
   operator: false
 error_handler: null
+git_sync:
+  repositories:
+    - exclude_types_override: []
+      git_repo_resource_path: $res:u/andres308g/foremost_git_repository_test_roa
+      group_by_folder: false
+      settings:
+        exclude_path: []
+        extra_include_path: []
+        include_path:
+          - f/**
+        include_type:
+          - flow
+          - app
+          - folder
+          - workspacedependencies
+          - variable
+          - schedule
+          - group
+          - settings
+          - user
+          - trigger
+          - resource
+      use_individual_branch: false
 operator_settings:
   assets: true
   audit_logs: true
