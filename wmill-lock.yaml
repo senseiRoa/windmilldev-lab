@@ -1,5 +1,5 @@
 version: v2
 locks:
-  f/pipeData/dados: febd6efe72fab7b9721d2a5370820410a8a1875ec65bf7ef6b412cf1ed2cc581
+  f/pipeData/dados: bc688d01d7588975408d851fce4199d40396232f47998551761b97400b3da117
   f/pipeData/tech_news_multiagent: 2fc3657126497f04ccf40346cf2185e580b3b7ce0fe66ee76ac98907e6045bad
   f/pipeData/TestAgent: e9c4f2a15c82197adcef7fe760ec87031384ff0dfe88a563a98eff019f0951e7
