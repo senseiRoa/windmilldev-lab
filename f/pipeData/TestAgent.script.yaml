@@ -1,0 +1,15 @@
+summary: ''
+description: ''
+lock: '!inline f/pipeData/TestAgent.script.lock'
+kind: script
+schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  properties:
+    topic:
+      type: string
+      description: Tema sobre el cual investigar y generar contenido
+      default: null
+      originalType: string
+  required:
+    - topic

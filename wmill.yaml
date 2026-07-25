@@ -1,0 +1,24 @@
+codebases: []
+defaultTs: bun
+excludes: []
+includeGroups: true
+includeKey: false
+includes:
+  - f/**
+includeSchedules: true
+includeSettings: true
+includeTriggers: true
+includeUsers: true
+nonDottedPaths: true
+skipApps: false
+skipFlows: false
+skipFolders: false
+skipResources: false
+skipResourceTypes: false
+skipScripts: false
+skipSecrets: true
+skipVariables: false
+skipWorkspaceDependencies: false
+syncBehavior: v1
+workspaces:
+  main: {}

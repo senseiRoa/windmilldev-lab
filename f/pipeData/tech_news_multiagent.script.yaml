@@ -1,0 +1,32 @@
+summary: ''
+description: ''
+lock: '!inline f/pipeData/tech_news_multiagent.script.lock'
+kind: script
+schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  properties:
+    max_results:
+      type: integer
+      description: ''
+      default: 6
+    model:
+      type: string
+      description: ''
+      default: llama3.1:8b
+      originalType: string
+    ollama_base_url:
+      type: string
+      description: ''
+      default: http://plusia-ollama:11434
+      originalType: string
+    query:
+      type: string
+      description: ''
+      default: noticias de tecnologia mas relevantes de hoy
+      originalType: string
+    retries:
+      type: integer
+      description: ''
+      default: 1
+  required: []
